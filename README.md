@@ -1,2 +1,3 @@
-# lite-booking-system-5qrm
-Automated issue comment bot repository
+# Lite Booking System 5Qrm
+
+Automated issue comment bot repository.
